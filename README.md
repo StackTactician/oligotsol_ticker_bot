@@ -1,16 +1,19 @@
-# Oligotsol Ticker Bot
+# Markets InfoBot
 
-A simple Telegram bot for checking live crypto prices from the Binance API, tailored for the Olisgotsol community.
+A simple Telegram bot for checking live cryptocurrency prices using the Binance API.
 
 ## Overview
 
-This bot provides real-time cryptocurrency price information directly within Telegram, using the public Binance API. It's designed to be lightweight and easily deployable, making it a convenient tool for staying updated on the crypto market.
+Markets InfoBot provides real-time cryptocurrency price information directly inside Telegram. It uses the public Binance API to fetch up-to-date market prices and is built to be lightweight, straightforward, and easy to deploy.
+
+If you just want quick crypto prices without dashboards, charts, or noise, this bot does the job.
 
 ## Features
 
-*   **Real-time Price Data:** Fetches the latest prices directly from Binance.
-*   **Simple Commands:** Easy-to-use Telegram commands for quick price checks.
-*   **Lightweight:** Minimal resource usage, suitable for deployment on various platforms.
+- **Real-time Price Data:** Fetches the latest prices directly from Binance.
+- **Simple Commands:** Clean, minimal Telegram commands for fast lookups.
+- **Lightweight:** Low resource usage, easy to run locally or on cloud platforms.
+
 
 ## Installation
 
