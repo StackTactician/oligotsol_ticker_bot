@@ -20,8 +20,8 @@ If you just want quick crypto prices without dashboards, charts, or noise, this 
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/StackTactician/Oligotsol-Ticker-Bot.git
-    cd Oligotsol-Ticker-Bot
+    git clone https://github.com/StackTactician/Markets-InfoBot.git
+    cd Markets-InfoBot
     ```
 
 2.  **Install dependencies:**
